@@ -1,0 +1,44 @@
+# LaTeX
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.dvi
+*.xdv
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+*.synctex.gz(busy)
+*.nav
+*.snm
+*.vrb
+
+# Bibliographies, indexes and glossaries
+*.bbl
+*.bcf
+*.blg
+*.run.xml
+*.idx
+*.ilg
+*.ind
+*.glo
+*.glg
+*.gls
+*.acn
+*.acr
+*.alg
+
+# Editors
+*~
+*.swp
+*.swo
+\#*#
+.\#*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
