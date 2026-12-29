@@ -1,4 +1,5 @@
 # LaTeX
+/notes/*/*.pdf
 *.aux
 *.log
 *.toc
